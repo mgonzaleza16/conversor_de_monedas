@@ -1,0 +1,807 @@
+[
+    {
+      "code": "AED",
+      "currencyName": "Dírham de los Emiratos Árabes Unidos",
+      "country": "Emiratos Árabes Unidos"
+    },
+    {
+      "code": "AFN",
+      "currencyName": "Afgani afgano",
+      "country": "Afganistán"
+    },
+    {
+      "code": "ALL",
+      "currencyName": "Lek albanés",
+      "country": "Albania"
+    },
+    {
+      "code": "AMD",
+      "currencyName": "Dram armenio",
+      "country": "Armenia"
+    },
+    {
+      "code": "ANG",
+      "currencyName": "Florín antillano neerlandés",
+      "country": "Antillas Neerlandesas"
+    },
+    {
+      "code": "AOA",
+      "currencyName": "Kwanza angoleño",
+      "country": "Angola"
+    },
+    {
+      "code": "ARS",
+      "currencyName": "Peso argentino",
+      "country": "Argentina"
+    },
+    {
+      "code": "AUD",
+      "currencyName": "Dólar australiano",
+      "country": "Australia"
+    },
+    {
+      "code": "AWG",
+      "currencyName": "Florín arubeño",
+      "country": "Aruba"
+    },
+    {
+      "code": "AZN",
+      "currencyName": "Manat azerbaiyano",
+      "country": "Azerbaiyán"
+    },
+    {
+      "code": "BAM",
+      "currencyName": "Marco de Bosnia y Herzegovina",
+      "country": "Bosnia y Herzegovina"
+    },
+    {
+      "code": "BBD",
+      "currencyName": "Dólar de Barbados",
+      "country": "Barbados"
+    },
+    {
+      "code": "BDT",
+      "currencyName": "Taka bangladesí",
+      "country": "Bangladés"
+    },
+    {
+      "code": "BGN",
+      "currencyName": "Lev búlgaro",
+      "country": "Bulgaria"
+    },
+    {
+      "code": "BHD",
+      "currencyName": "Dinar bahreiní",
+      "country": "Baréin"
+    },
+    {
+      "code": "BIF",
+      "currencyName": "Franco burundés",
+      "country": "Burundi"
+    },
+    {
+      "code": "BMD",
+      "currencyName": "Dólar bermudeño",
+      "country": "Bermudas"
+    },
+    {
+      "code": "BND",
+      "currencyName": "Dólar de Brunéi",
+      "country": "Brunéi"
+    },
+    {
+      "code": "BOB",
+      "currencyName": "Boliviano boliviano",
+      "country": "Bolivia"
+    },
+    {
+      "code": "BRL",
+      "currencyName": "Real brasileño",
+      "country": "Brasil"
+    },
+    {
+      "code": "BSD",
+      "currencyName": "Dólar bahameño",
+      "country": "Bahamas"
+    },
+    {
+      "code": "BTN",
+      "currencyName": "Ngultrum butanés",
+      "country": "Bután"
+    },
+    {
+      "code": "BWP",
+      "currencyName": "Pula botsuano",
+      "country": "Botsuana"
+    },
+    {
+      "code": "BYN",
+      "currencyName": "Rublo bielorruso",
+      "country": "Bielorrusia"
+    },
+    {
+      "code": "BZD",
+      "currencyName": "Dólar beliceño",
+      "country": "Belice"
+    },
+    {
+      "code": "CAD",
+      "currencyName": "Dólar canadiense",
+      "country": "Canadá"
+    },
+    {
+      "code": "CDF",
+      "currencyName": "Franco congoleño",
+      "country": "República Democrática del Congo"
+    },
+    {
+      "code": "CHF",
+      "currencyName": "Franco suizo",
+      "country": "Suiza"
+    },
+    {
+      "code": "CLP",
+      "currencyName": "Peso chileno",
+      "country": "Chile"
+    },
+    {
+      "code": "CNY",
+      "currencyName": "Renminbi chino",
+      "country": "China"
+    },
+    {
+      "code": "COP",
+      "currencyName": "Peso colombiano",
+      "country": "Colombia"
+    },
+    {
+      "code": "CRC",
+      "currencyName": "Colón costarricense",
+      "country": "Costa Rica"
+    },
+    {
+      "code": "CUP",
+      "currencyName": "Peso cubano",
+      "country": "Cuba"
+    },
+    {
+      "code": "CVE",
+      "currencyName": "Escudo caboverdiano",
+      "country": "Cabo Verde"
+    },
+    {
+      "code": "CZK",
+      "currencyName": "Corona checa",
+      "country": "República Checa"
+    },
+    {
+      "code": "DJF",
+      "currencyName": "Franco yibutiano",
+      "country": "Yibuti"
+    },
+    {
+      "code": "DKK",
+      "currencyName": "Corona danesa",
+      "country": "Dinamarca"
+    },
+    {
+      "code": "DOP",
+      "currencyName": "Peso dominicano",
+      "country": "República Dominicana"
+    },
+    {
+      "code": "DZD",
+      "currencyName": "Dinar argelino",
+      "country": "Argelia"
+    },
+    {
+      "code": "EGP",
+      "currencyName": "Libra egipcia",
+      "country": "Egipto"
+    },
+    {
+      "code": "ERN",
+      "currencyName": "Nakfa eritreo",
+      "country": "Eritrea"
+    },
+    {
+      "code": "ETB",
+      "currencyName": "Birr etíope",
+      "country": "Etiopía"
+    },
+    {
+      "code": "EUR",
+      "currencyName": "Euro",
+      "country": "Unión Europea"
+    },
+    {
+      "code": "FJD",
+      "currencyName": "Dólar fiyiano",
+      "country": "Fiyi"
+    },
+    {
+      "code": "FKP",
+      "currencyName": "Libra de las Islas Malvinas",
+      "country": "Islas Malvinas"
+    },
+    {
+      "code": "FOK",
+      "currencyName": "Corona feroesa",
+      "country": "Islas Feroe"
+    },
+    {
+      "code": "GBP",
+      "currencyName": "Libra esterlina",
+      "country": "Reino Unido"
+    },
+    {
+      "code": "GEL",
+      "currencyName": "Lari georgiano",
+      "country": "Georgia"
+    },
+    {
+      "code": "GGP",
+      "currencyName": "Libra de Guernsey",
+      "country": "Guernsey"
+    },
+    {
+      "code": "GHS",
+      "currencyName": "Cedi ghanés",
+      "country": "Ghana"
+    },
+    {
+      "code": "GIP",
+      "currencyName": "Libra de Gibraltar",
+      "country": "Gibraltar"
+    },
+    {
+      "code": "GMD",
+      "currencyName": "Dalasi gambiano",
+      "country": "Gambia"
+    },
+    {
+      "code": "GNF",
+      "currencyName": "Franco guineano",
+      "country": "Guinea"
+    },
+    {
+      "code": "GTQ",
+      "currencyName": "Quetzal guatemalteco",
+      "country": "Guatemala"
+    },
+    {
+      "code": "GYD",
+      "currencyName": "Dólar guyanés",
+      "country": "Guyana"
+    },
+    {
+      "code": "HKD",
+      "currencyName": "Dólar de Hong Kong",
+      "country": "Hong Kong"
+    },
+    {
+      "code": "HNL",
+      "currencyName": "Lempira hondureña",
+      "country": "Honduras"
+    },
+    {
+      "code": "HRK",
+      "currencyName": "Kuna croata",
+      "country": "Croacia"
+    },
+    {
+      "code": "HTG",
+      "currencyName": "Gourde haitiano",
+      "country": "Haití"
+    },
+    {
+      "code": "HUF",
+      "currencyName": "Forinto húngaro",
+      "country": "Hungría"
+    },
+    {
+      "code": "IDR",
+      "currencyName": "Rupia indonesia",
+      "country": "Indonesia"
+    },
+    {
+      "code": "ILS",
+      "currencyName": "Nuevo shéquel israelí",
+      "country": "Israel"
+    },
+    {
+      "code": "IMP",
+      "currencyName": "Libra de la Isla de Man",
+      "country": "Isla de Man"
+    },
+    {
+      "code": "INR",
+      "currencyName": "Rupia india",
+      "country": "India"
+    },
+    {
+      "code": "IQD",
+      "currencyName": "Dinar iraquí",
+      "country": "Irak"
+    },
+    {
+      "code": "IRR",
+      "currencyName": "Rial iraní",
+      "country": "Irán"
+    },
+    {
+      "code": "ISK",
+      "currencyName": "Corona islandesa",
+      "country": "Islandia"
+    },
+    {
+      "code": "JEP",
+      "currencyName": "Libra de Jersey",
+      "country": "Jersey"
+    },
+    {
+      "code": "JMD",
+      "currencyName": "Dólar jamaicano",
+      "country": "Jamaica"
+    },
+    {
+      "code": "JOD",
+      "currencyName": "Dinar jordano",
+      "country": "Jordania"
+    },
+    {
+      "code": "JPY",
+      "currencyName": "Yen japonés",
+      "country": "Japón"
+    },
+    {
+      "code": "KES",
+      "currencyName": "Chelín keniano",
+      "country": "Kenia"
+    },
+    {
+      "code": "KGS",
+      "currencyName": "Som kirguís",
+      "country": "Kirguistán"
+    },
+    {
+      "code": "KHR",
+      "currencyName": "Riel camboyano",
+      "country": "Camboya"
+    },
+    {
+      "code": "KID",
+      "currencyName": "Dólar de Kiribati",
+      "country": "Kiribati"
+    },
+    {
+      "code": "KMF",
+      "currencyName": "Franco comorense",
+      "country": "Comoras"
+    },
+    {
+      "code": "KRW",
+      "currencyName": "Won surcoreano",
+      "country": "Corea del Sur"
+    },
+    {
+      "code": "KWD",
+      "currencyName": "Dinar kuwaití",
+      "country": "Kuwait"
+    },
+    {
+      "code": "KYD",
+      "currencyName": "Dólar de las Islas Caimán",
+      "country": "Islas Caimán"
+    },
+    {
+      "code": "KZT",
+      "currencyName": "Tenge kazajo",
+      "country": "Kazajistán"
+    },
+    {
+      "code": "LAK",
+      "currencyName": "Kip laosiano",
+      "country": "Laos"
+    },
+    {
+      "code": "LBP",
+      "currencyName": "Libra libanesa",
+      "country": "Líbano"
+    },
+    {
+      "code": "LKR",
+      "currencyName": "Rupia de Sri Lanka",
+      "country": "Sri Lanka"
+    },
+    {
+      "code": "LRD",
+      "currencyName": "Dólar liberiano",
+      "country": "Liberia"
+    },
+    {
+      "code": "LSL",
+      "currencyName": "Loti lesotense",
+      "country": "Lesoto"
+    },
+    {
+      "code": "LYD",
+      "currencyName": "Dinar libio",
+      "country": "Libia"
+    },
+    {
+      "code": "MAD",
+      "currencyName": "Dírham marroquí",
+      "country": "Marruecos"
+    },
+    {
+      "code": "MDL",
+      "currencyName": "Leu moldavo",
+      "country": "Moldavia"
+    },
+    {
+      "code": "MGA",
+      "currencyName": "Ariary malgache",
+      "country": "Madagascar"
+    },
+    {
+      "code": "MKD",
+      "currencyName": "Denar macedonio",
+      "country": "Macedonia del Norte"
+    },
+    {
+      "code": "MMK",
+      "currencyName": "Kyat birmano",
+      "country": "Myanmar"
+    },
+    {
+      "code": "MNT",
+      "currencyName": "Tugrik mongol",
+      "country": "Mongolia"
+    },
+    {
+      "code": "MOP",
+      "currencyName": "Pataca macaense",
+      "country": "Macao"
+    },
+    {
+      "code": "MRU",
+      "currencyName": "Ouguiya mauritana",
+      "country": "Mauritania"
+    },
+    {
+      "code": "MUR",
+      "currencyName": "Rupia mauriciana",
+      "country": "Mauricio"
+    },
+    {
+      "code": "MVR",
+      "currencyName": "Rufiyaa maldiva",
+      "country": "Maldivas"
+    },
+    {
+      "code": "MWK",
+      "currencyName": "Kwacha malauí",
+      "country": "Malaui"
+    },
+    {
+      "code": "MXN",
+      "currencyName": "Peso mexicano",
+      "country": "México"
+    },
+    {
+      "code": "MYR",
+      "currencyName": "Ringgit malayo",
+      "country": "Malasia"
+    },
+    {
+      "code": "MZN",
+      "currencyName": "Metical mozambiqueño",
+      "country": "Mozambique"
+    },
+    {
+      "code": "NAD",
+      "currencyName": "Dólar namibio",
+      "country": "Namibia"
+    },
+    {
+      "code": "NGN",
+      "currencyName": "Naira nigeriana",
+      "country": "Nigeria"
+    },
+    {
+      "code": "NIO",
+      "currencyName": "Córdoba nicaragüense",
+      "country": "Nicaragua"
+    },
+    {
+      "code": "NOK",
+      "currencyName": "Corona noruega",
+      "country": "Noruega"
+    },
+    {
+      "code": "NPR",
+      "currencyName": "Rupia nepalí",
+      "country": "Nepal"
+    },
+    {
+      "code": "NZD",
+      "currencyName": "Dólar neozelandés",
+      "country": "Nueva Zelanda"
+    },
+    {
+      "code": "OMR",
+      "currencyName": "Rial omaní",
+      "country": "Omán"
+    },
+    {
+      "code": "PAB",
+      "currencyName": "Balboa panameño",
+      "country": "Panamá"
+    },
+    {
+      "code": "PEN",
+      "currencyName": "Sol peruano",
+      "country": "Perú"
+    },
+    {
+      "code": "PGK",
+      "currencyName": "Kina de Papúa Nueva Guinea",
+      "country": "Papúa Nueva Guinea"
+    },
+    {
+      "code": "PHP",
+      "currencyName": "Peso filipino",
+      "country": "Filipinas"
+    },
+    {
+      "code": "PKR",
+      "currencyName": "Rupia paquistaní",
+      "country": "Pakistán"
+    },
+    {
+      "code": "PLN",
+      "currencyName": "Złoty polaco",
+      "country": "Polonia"
+    },
+    {
+      "code": "PYG",
+      "currencyName": "Guaraní paraguayo",
+      "country": "Paraguay"
+    },
+    {
+      "code": "QAR",
+      "currencyName": "Rial catarí",
+      "country": "Catar"
+    },
+    {
+      "code": "RON",
+      "currencyName": "Leu rumano",
+      "country": "Rumanía"
+    },
+    {
+      "code": "RSD",
+      "currencyName": "Dinar serbio",
+      "country": "Serbia"
+    },
+    {
+      "code": "RUB",
+      "currencyName": "Rublo ruso",
+      "country": "Rusia"
+    },
+    {
+      "code": "RWF",
+      "currencyName": "Franco ruandés",
+      "country": "Ruanda"
+    },
+    {
+      "code": "SAR",
+      "currencyName": "Rial saudí",
+      "country": "Arabia Saudita"
+    },
+    {
+      "code": "SBD",
+      "currencyName": "Dólar de las Islas Salomón",
+      "country": "Islas Salomón"
+    },
+    {
+      "code": "SCR",
+      "currencyName": "Rupia de Seychelles",
+      "country": "Seychelles"
+    },
+    {
+      "code": "SDG",
+      "currencyName": "Libra sudanesa",
+      "country": "Sudán"
+    },
+    {
+      "code": "SEK",
+      "currencyName": "Corona sueca",
+      "country": "Suecia"
+    },
+    {
+      "code": "SGD",
+      "currencyName": "Dólar de Singapur",
+      "country": "Singapur"
+    },
+    {
+      "code": "SHP",
+      "currencyName": "Libra de Santa Elena",
+      "country": "Santa Elena"
+    },
+    {
+      "code": "SLE",
+      "currencyName": "Leone de Sierra Leona",
+      "country": "Sierra Leona"
+    },
+    {
+      "code": "SOS",
+      "currencyName": "Chelín somalí",
+      "country": "Somalia"
+    },
+    {
+      "code": "SRD",
+      "currencyName": "Dólar surinamés",
+      "country": "Surinam"
+    },
+    {
+      "code": "SSP",
+      "currencyName": "Libra sudanesa del sur",
+      "country": "Sudán del Sur"
+    },
+    {
+      "code": "STN",
+      "currencyName": "Dobra de Santo Tomé y Príncipe",
+      "country": "Santo Tomé y Príncipe"
+    },
+    {
+      "code": "SYP",
+      "currencyName": "Libra siria",
+      "country": "Siria"
+    },
+    {
+      "code": "SZL",
+      "currencyName": "Lilangeni esuatini",
+      "country": "Esuatini"
+    },
+    {
+      "code": "THB",
+      "currencyName": "Baht tailandés",
+      "country": "Tailandia"
+    },
+    {
+      "code": "TJS",
+      "currencyName": "Somoni tayiko",
+      "country": "Tayikistán"
+    },
+    {
+      "code": "TMT",
+      "currencyName": "Manat turcomano",
+      "country": "Turkmenistán"
+    },
+    {
+      "code": "TND",
+      "currencyName": "Dinar tunecino",
+      "country": "Túnez"
+    },
+    {
+      "code": "TOP",
+      "currencyName": "Paʻanga tongano",
+      "country": "Tonga"
+    },
+    {
+      "code": "TRY",
+      "currencyName": "Lira turca",
+      "country": "Turquía"
+    },
+    {
+      "code": "TTD",
+      "currencyName": "Dólar de Trinidad y Tobago",
+      "country": "Trinidad y Tobago"
+    },
+    {
+      "code": "TVD",
+      "currencyName": "Dólar tuvaluano",
+      "country": "Tuvalu"
+    },
+    {
+      "code": "TWD",
+      "currencyName": "Nuevo dólar taiwanés",
+      "country": "Taiwán"
+    },
+    {
+      "code": "TZS",
+      "currencyName": "Chelín tanzano",
+      "country": "Tanzania"
+    },
+    {
+      "code": "UAH",
+      "currencyName": "Grivna ucraniana",
+      "country": "Ucrania"
+    },
+    {
+      "code": "UGX",
+      "currencyName": "Chelín ugandés",
+      "country": "Uganda"
+    },
+    {
+      "code": "USD",
+      "currencyName": "Dólar estadounidense",
+      "country": "Estados Unidos"
+    },
+    {
+      "code": "UYU",
+      "currencyName": "Peso uruguayo",
+      "country": "Uruguay"
+    },
+    {
+      "code": "UZS",
+      "currencyName": "Som uzbeko",
+      "country": "Uzbekistán"
+    },
+    {
+      "code": "VES",
+      "currencyName": "Bolívar soberano venezolano",
+      "country": "Venezuela"
+    },
+    {
+      "code": "VND",
+      "currencyName": "Dong vietnamita",
+      "country": "Vietnam"
+    },
+    {
+      "code": "VUV",
+      "currencyName": "Vatu vanuatuense",
+      "country": "Vanuatu"
+    },
+    {
+      "code": "WST",
+      "currencyName": "Tālā samoano",
+      "country": "Samoa"
+    },
+    {
+      "code": "XAF",
+      "currencyName": "Franco CFA de África Central",
+      "country": "CEMAC"
+    },
+    {
+      "code": "XCD",
+      "currencyName": "Dólar del Caribe Oriental",
+      "country": "Organización de Estados del Caribe Oriental"
+    },
+    {
+      "code": "XDR",
+      "currencyName": "Derechos Especiales de Giro",
+      "country": "Fondo Monetario Internacional"
+    },
+    {
+      "code": "XOF",
+      "currencyName": "Franco CFA de África Occidental",
+      "country": "CFA"
+    },
+    {
+      "code": "XPF",
+      "currencyName": "Franco CFP",
+      "country": "Colectividades de Ultramar"
+    },
+    {
+      "code": "YER",
+      "currencyName": "Rial yemení",
+      "country": "Yemen"
+    },
+    {
+      "code": "ZAR",
+      "currencyName": "Rand sudafricano",
+      "country": "Sudáfrica"
+    },
+    {
+      "code": "ZMW",
+      "currencyName": "Kwacha zambiano",
+      "country": "Zambia"
+    },
+    {
+      "code": "ZWL",
+      "currencyName": "Dólar zimbabuense",
+      "country": "Zimbabue"
+    }
+]
